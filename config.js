@@ -1,0 +1,1 @@
+console.log("Working area move to the staging area");
